@@ -6,17 +6,6 @@ A personal finance web application combining a financial dashboard, portfolio bu
 
 ---
 
-## ⚠️ Important Heads-Up Before Running Locally
-
-Before following setup instructions, note these current repository gaps so you don't hit unexpected errors:
-
-1. **Missing backend route (startup blocker):** `backend/server.js` mounts `app.use('/api/news', require('./routes/news'))` on line 45, but `backend/routes/news.js` does not exist in the repository (`crypto.js`, `market.js`, `portfolio.js`, and `user.js` exist). Running `npm run dev` or `npm start` in `backend/` throws `Error: Cannot find module './routes/news'` unless you add `backend/routes/news.js` or temporarily comment out line 45 locally.
-2. **Frontend currently uses local demo state:** `src/App.jsx` manages mock `userData` and calculates portfolio projections client-side with `setTimeout`. `src/services/api.js` is not yet imported by any component and points to `http://localhost:8000/api` (`POST /portfolio-recommendations`), whereas the Express backend listens on port `5000` and has no `/portfolio-recommendations` route.
-3. **Vite port vs. backend CORS default:** `vite.config.js` leaves `server.port` unset (Vite defaults to `http://localhost:5173`), while `backend/env.example`, `backend/middleware/auth.js`, and `backend/start.sh` default `FRONTEND_URL` to `http://localhost:5174`. Align them using one of the options in [Local Setup](#-local-setup).
-4. **No `LICENSE` file in repo root:** `backend/package.json` declares `"license": "MIT"`, but there is no root `LICENSE` file yet.
-
----
-
 ## 🏗️ System Architecture
 
 ![Smart Finance Hub System Architecture](docs/architecture.svg)
