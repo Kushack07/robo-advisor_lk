@@ -1,0 +1,487 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 792" width="1360" height="792" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <!-- Sharp AWS-style open arrowheads -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#232F3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-dashed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 8.5 1.5 L 1.5 5 L 8.5 8.5" fill="none" stroke="#232F3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <!-- Subtle shadow only for crisp depth if needed; AWS diagrams stay flat -->
+  </defs>
+
+  <!-- Pure White Background -->
+  <rect x="0" y="0" width="1360" height="792" fill="#FFFFFF"/>
+
+  <!-- ================================================================ -->
+  <!-- OUTER BOUNDARY FRAME (mirrors "AWS Cloud")                        -->
+  <!-- ================================================================ -->
+  <rect x="24" y="20" width="1312" height="702" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.8"/>
+
+  <!-- Outer Top-Left Badge -->
+  <rect x="24" y="20" width="42" height="42" fill="#232F3E"/>
+  <g transform="translate(33, 29)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.5 17.5H18a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 8 8.3a3.8 3.8 0 0 0-1.5 9.2Z"/>
+    <path d="M9.5 13.5l2 2 3.8-4"/>
+  </g>
+  <text x="82" y="47" font-size="16" font-weight="700" fill="#16191F">Smart Finance Hub</text>
+  <text x="234" y="47" font-size="14" font-weight="400" fill="#545B64">(robo-advisor_lk · System Architecture)</text>
+  <text x="1318" y="46" font-size="12" font-weight="500" fill="#545B64" text-anchor="end">Verified against repository source</text>
+
+  <!-- ================================================================ -->
+  <!-- LEFT MAIN ACCOUNT / RUNTIME CONTAINER                             -->
+  <!-- ================================================================ -->
+  <rect x="48" y="90" width="844" height="606" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.5"/>
+
+  <!-- Left Container Top-Left Badge -->
+  <rect x="48" y="90" width="36" height="36" fill="#232F3E"/>
+  <g transform="translate(55, 97)" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="18" height="6" rx="1"/>
+    <rect x="2" y="13" width="18" height="6" rx="1"/>
+    <circle cx="6" cy="6" r="0.8" fill="#FFFFFF"/>
+    <circle cx="6" cy="16" r="0.8" fill="#FFFFFF"/>
+    <line x1="10" y1="6" x2="16" y2="6"/>
+    <line x1="10" y1="16" x2="16" y2="16"/>
+  </g>
+  <text x="98" y="114" font-size="14.5" font-weight="700" fill="#16191F">Application Stack (Local Dev / Self-Hosted)</text>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT MAIN CONTAINER (mirrors "AWS Managed Account")              -->
+  <!-- ================================================================ -->
+  <rect x="936" y="90" width="376" height="606" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.5"/>
+
+  <!-- Right Container Top-Left Badge -->
+  <rect x="936" y="90" width="36" height="36" fill="#232F3E"/>
+  <g transform="translate(943, 97)" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="11" cy="11" r="8.5"/>
+    <ellipse cx="11" cy="11" rx="3.8" ry="8.5"/>
+    <line x1="2.8" y1="8.2" x2="19.2" y2="8.2"/>
+    <line x1="2.8" y1="13.8" x2="19.2" y2="13.8"/>
+  </g>
+  <text x="986" y="114" font-size="14.5" font-weight="700" fill="#16191F">External APIs &amp; Services</text>
+
+  <!-- ================================================================ -->
+  <!-- DASHED INNER GROUP: SECURITY & AUTH MIDDLEWARE                    -->
+  <!-- (mirrors dashed "Authentication" box)                             -->
+  <!-- ================================================================ -->
+  <rect x="192" y="148" width="234" height="142" fill="#FAFBFC" stroke="#7D8998" stroke-width="1.25" stroke-dasharray="5,4"/>
+  <text x="309" y="169" font-size="12.5" font-weight="600" fill="#232F3E" text-anchor="middle">Security &amp; Auth Middleware</text>
+
+  <!-- Red Tile: JWT + bcrypt -->
+  <rect x="218" y="184" width="60" height="60" fill="#DD344C"/>
+  <g transform="translate(229, 195)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="5" width="34" height="26" rx="2"/>
+    <circle cx="13" cy="16" r="4"/>
+    <path d="M7.5 26c1.2-3 3.2-4.5 5.5-4.5s4.3 1.5 5.5 4.5"/>
+    <line x1="23" y1="14" x2="31" y2="14"/>
+    <line x1="23" y1="20" x2="29" y2="20"/>
+    <circle cx="30" cy="27" r="5" fill="#DD344C" stroke="#FFFFFF" stroke-width="1.8"/>
+    <path d="M27.8 27l1.6 1.6 3-3"/>
+  </g>
+  <text x="248" y="262" font-size="11.5" font-weight="600" fill="#16191F" text-anchor="middle">JWT &amp; bcrypt</text>
+  <text x="248" y="276" font-size="10" fill="#545B64" text-anchor="middle">7d · 12 rounds</text>
+
+  <!-- Crimson/Slate Tile: Helmet / CORS / Rate Limit -->
+  <rect x="336" y="184" width="60" height="60" fill="#3B48CC"/>
+  <g transform="translate(347, 195)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 3l13 5v9c0 8.5-5.6 14.8-13 18-7.4-3.2-13-9.5-13-18V8l13-5Z"/>
+    <path d="M14 19l3.5 3.5 6.8-7"/>
+  </g>
+  <text x="366" y="262" font-size="11.5" font-weight="600" fill="#16191F" text-anchor="middle">Helmet &amp; CORS</text>
+  <text x="366" y="276" font-size="10" fill="#545B64" text-anchor="middle">100 req / min</text>
+
+  <!-- ================================================================ -->
+  <!-- MONGODB / MONGOOSE TILE (mirrors Amazon DynamoDB)                 -->
+  <!-- ================================================================ -->
+  <rect x="478" y="184" width="62" height="62" fill="#C925D1"/>
+  <g transform="translate(490, 196)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="15" cy="7" rx="11" ry="4.2"/>
+    <path d="M4 7v24c0 2.3 4.9 4.2 11 4.2 2.4 0 4.6-.3 6.4-.8"/>
+    <path d="M4 15c0 2.3 4.9 4.2 11 4.2 1.8 0 3.5-.2 5-.5"/>
+    <path d="M4 23c0 2.3 4.9 4.2 11 4.2"/>
+    <path d="M26 7v7"/>
+    <polygon points="29,15 22,25 28,25 26,35 35,23 29,23" fill="#C925D1" stroke="#FFFFFF" stroke-width="1.6"/>
+  </g>
+  <text x="509" y="264" font-size="12" font-weight="600" fill="#16191F" text-anchor="middle">MongoDB</text>
+  <text x="509" y="279" font-size="10.5" fill="#545B64" text-anchor="middle">Mongoose 8 · User</text>
+  <text x="509" y="292" font-size="10" fill="#545B64" text-anchor="middle">model &amp; indexes</text>
+
+  <!-- ================================================================ -->
+  <!-- AXIOS API CLIENT (mirrors AWS AppSync — dashed unwired indicator) -->
+  <!-- ================================================================ -->
+  <rect x="278" y="346" width="62" height="62" fill="#E7157B"/>
+  <g transform="translate(290, 358)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="19" cy="19" r="13"/>
+    <circle cx="19" cy="9" r="2.8" fill="#E7157B"/>
+    <circle cx="10.5" cy="24" r="2.8" fill="#E7157B"/>
+    <circle cx="27.5" cy="24" r="2.8" fill="#E7157B"/>
+    <line x1="17.2" y1="11.2" x2="12.2" y2="21.4"/>
+    <line x1="20.8" y1="11.2" x2="25.8" y2="21.4"/>
+    <line x1="13.3" y1="24" x2="24.7" y2="24"/>
+  </g>
+  <text x="309" y="426" font-size="12" font-weight="600" fill="#16191F" text-anchor="middle">Axios API Client</text>
+  <text x="309" y="441" font-size="10" fill="#545B64" text-anchor="middle">src/services/api.js</text>
+  <text x="309" y="454" font-size="9.5" font-weight="600" fill="#C92A2A" text-anchor="middle">(unwired · :8000*)</text>
+
+  <!-- ================================================================ -->
+  <!-- EXPRESS 4 SERVER (mirrors AWS Lambda)                             -->
+  <!-- ================================================================ -->
+  <rect x="478" y="346" width="62" height="62" fill="#ED7100"/>
+  <g transform="translate(490, 358)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="5" width="32" height="10" rx="1.5"/>
+    <rect x="3" y="21" width="32" height="10" rx="1.5"/>
+    <circle cx="9" cy="10" r="1.4" fill="#FFFFFF"/>
+    <circle cx="9" cy="26" r="1.4" fill="#FFFFFF"/>
+    <line x1="15" y1="10" x2="29" y2="10"/>
+    <line x1="15" y1="26" x2="29" y2="26"/>
+    <path d="M19 15v6"/>
+  </g>
+  <text x="509" y="426" font-size="12" font-weight="600" fill="#16191F" text-anchor="middle">Express 4 Server</text>
+  <text x="509" y="441" font-size="10" fill="#545B64" text-anchor="middle">backend/server.js</text>
+  <text x="509" y="454" font-size="10" fill="#545B64" text-anchor="middle">PORT :5000 · /health</text>
+
+  <!-- ================================================================ -->
+  <!-- EXPRESS API ROUTES WORKFLOW BOX (mirrors Step Functions workflow) -->
+  <!-- ================================================================ -->
+  <rect x="616" y="148" width="248" height="398" fill="#FFFFFF" stroke="#E7157B" stroke-width="1.8"/>
+
+  <!-- Pink Top-Left Badge -->
+  <rect x="616" y="148" width="32" height="32" fill="#E7157B"/>
+  <g transform="translate(622, 154)" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="7" width="5" height="5"/>
+    <rect x="14" y="2" width="5" height="5"/>
+    <rect x="14" y="12" width="5" height="5"/>
+    <path d="M6 9.5h4V4.5h4M10 9.5v5h4"/>
+  </g>
+  <text x="658" y="168" font-size="13" font-weight="700" fill="#16191F">Express API Routes</text>
+  <text x="658" y="182" font-size="10.5" fill="#545B64">backend/routes/*</text>
+
+  <!-- Route Tile 1: /api/user/* (Purple/Magenta - MongoDB-backed) -->
+  <g transform="translate(634, 200)">
+    <rect x="0" y="0" width="44" height="44" fill="#C925D1"/>
+    <g transform="translate(10, 10)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="4"/>
+      <path d="M4 21c1-4.2 4-6.5 8-6.5s7 2.3 8 6.5"/>
+    </g>
+    <text x="56" y="19" font-size="12.5" font-weight="700" fill="#16191F">/api/user/*</text>
+    <text x="56" y="34" font-size="10.5" fill="#545B64">JWT · MongoDB (16 routes)</text>
+  </g>
+
+  <!-- Route Tile 2: /api/crypto/* (Green - Live API + fallback) -->
+  <g transform="translate(634, 266)">
+    <rect x="0" y="0" width="44" height="44" fill="#3F8624"/>
+    <g transform="translate(10, 10)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M9.5 8.5h4a2.2 2.2 0 0 1 0 4.4h-4m0-4.4v8.8m0-4.4h4.5a2.2 2.2 0 0 1 0 4.4H9.5"/>
+    </g>
+    <text x="56" y="19" font-size="12.5" font-weight="700" fill="#16191F">/api/crypto/*</text>
+    <text x="56" y="34" font-size="10.5" fill="#545B64">Live API + mock fallback</text>
+  </g>
+
+  <!-- Route Tile 3: /api/market/* (Orange - Mock) -->
+  <g transform="translate(634, 332)">
+    <rect x="0" y="0" width="44" height="44" fill="#ED7100"/>
+    <g transform="translate(10, 10)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="3,17 9,11 13,15 21,6"/>
+      <polyline points="16,6 21,6 21,11"/>
+      <line x1="3" y1="21" x2="21" y2="21"/>
+    </g>
+    <text x="56" y="19" font-size="12.5" font-weight="700" fill="#16191F">/api/market/*</text>
+    <text x="56" y="34" font-size="10.5" fill="#545B64">Mock data (5 routes)</text>
+  </g>
+
+  <!-- Route Tile 4: /api/portfolio/* (Orange - In-memory mock) -->
+  <g transform="translate(634, 398)">
+    <rect x="0" y="0" width="44" height="44" fill="#ED7100"/>
+    <g transform="translate(10, 10)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3a9 9 0 1 0 9 9h-9V3Z"/>
+      <path d="M15 3.3A9 9 0 0 1 20.7 9H15V3.3Z"/>
+    </g>
+    <text x="56" y="19" font-size="12.5" font-weight="700" fill="#16191F">/api/portfolio/*</text>
+    <text x="56" y="34" font-size="10.5" fill="#545B64">In-memory mock (8 routes)</text>
+  </g>
+
+  <!-- Route Tile 5: /api/news (Dashed Red - Missing Blocker) -->
+  <g transform="translate(634, 464)">
+    <rect x="0" y="0" width="44" height="44" fill="#FFF5F5" stroke="#DD344C" stroke-width="1.6" stroke-dasharray="4,3"/>
+    <g transform="translate(10, 10)" fill="none" stroke="#DD344C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 4l9 16H3L12 4Z"/>
+      <line x1="12" y1="10" x2="12" y2="14.5"/>
+      <circle cx="12" cy="17.5" r="0.6" fill="#DD344C"/>
+    </g>
+    <text x="56" y="19" font-size="12.5" font-weight="700" fill="#C92A2A">/api/news</text>
+    <text x="56" y="34" font-size="10.5" fill="#C92A2A">Missing news.js (blocker)</text>
+  </g>
+
+  <text x="740" y="531" font-size="9.5" fill="#687078" text-anchor="middle">See README for route caveats (/trending, /sell)</text>
+
+  <!-- ================================================================ -->
+  <!-- BOTTOM FRONTEND ROW (mirrors CloudFront -> Amazon S3)             -->
+  <!-- ================================================================ -->
+  <!-- Purple Tile: Vite 7 Dev / Static Build -->
+  <rect x="278" y="576" width="62" height="62" fill="#8C4FFF"/>
+  <g transform="translate(290, 588)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="19" cy="19" r="14"/>
+    <ellipse cx="19" cy="19" rx="6.2" ry="14"/>
+    <line x1="5.5" y1="15" x2="32.5" y2="15"/>
+    <line x1="5.5" y1="23" x2="32.5" y2="23"/>
+    <circle cx="19" cy="15" r="1.6" fill="#FFFFFF"/>
+    <circle cx="25" cy="23" r="1.6" fill="#FFFFFF"/>
+    <circle cx="13" cy="23" r="1.6" fill="#FFFFFF"/>
+  </g>
+  <text x="309" y="656" font-size="12" font-weight="600" fill="#16191F" text-anchor="middle">Vite 7 Server</text>
+  <text x="309" y="671" font-size="10" fill="#545B64" text-anchor="middle">Dev :5173 · Build dist/</text>
+
+  <!-- Green Tile: React 19 SPA -->
+  <rect x="478" y="576" width="62" height="62" fill="#3F8624"/>
+  <g transform="translate(490, 588)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="4" width="34" height="28" rx="2"/>
+    <line x1="2" y1="11" x2="36" y2="11"/>
+    <circle cx="7" cy="7.5" r="1" fill="#FFFFFF"/>
+    <circle cx="11.5" cy="7.5" r="1" fill="#FFFFFF"/>
+    <rect x="7" y="16" width="10" height="11" rx="1"/>
+    <line x1="21" y1="17" x2="31" y2="17"/>
+    <line x1="21" y1="21.5" x2="31" y2="21.5"/>
+    <line x1="21" y1="26" x2="27" y2="26"/>
+  </g>
+  <text x="509" y="656" font-size="12" font-weight="600" fill="#16191F" text-anchor="middle">React 19 SPA</text>
+  <text x="509" y="671" font-size="10" fill="#545B64" text-anchor="middle">10 views · local demo state</text>
+  <text x="509" y="684" font-size="9.5" fill="#545B64" text-anchor="middle">+ localStorage dark mode</text>
+
+  <!-- Subtle Deployment Target Note under Workflow Box (mirrors Fargate spot) -->
+  <rect x="652" y="576" width="62" height="62" fill="#ED7100"/>
+  <g transform="translate(664, 588)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 3l14 7.5v15L19 33 5 25.5v-15L19 3Z"/>
+    <path d="M5 10.5L19 18l14-7.5"/>
+    <path d="M19 18v15"/>
+  </g>
+  <text x="728" y="597" font-size="11.5" font-weight="600" fill="#16191F">Production Host</text>
+  <text x="728" y="612" font-size="10" fill="#545B64">Vercel / Netlify (SPA)</text>
+  <text x="728" y="626" font-size="10" fill="#545B64">Railway / Heroku (API)</text>
+  <text x="728" y="640" font-size="10" fill="#545B64">+ MongoDB Atlas</text>
+
+  <!-- ================================================================ -->
+  <!-- FAR-LEFT ACTORS: MONITOR UI + USER (mirrors Data Transfer Hub UI) -->
+  <!-- ================================================================ -->
+  <!-- Desktop Browser / Monitor Icon -->
+  <g transform="translate(76, 488)" fill="none" stroke="#232F3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="4" width="48" height="36" rx="2"/>
+    <rect x="9" y="9" width="38" height="22"/>
+    <line x1="28" y1="40" x2="28" y2="48"/>
+    <line x1="16" y1="48" x2="40" y2="48"/>
+    <line x1="14" y1="15" x2="31" y2="15"/>
+    <line x1="14" y1="20" x2="41" y2="20"/>
+    <line x1="14" y1="25" x2="26" y2="25"/>
+  </g>
+  <text x="104" y="553" font-size="11.5" font-weight="600" fill="#16191F" text-anchor="middle">Smart Finance</text>
+  <text x="104" y="567" font-size="11.5" font-weight="600" fill="#16191F" text-anchor="middle">Hub UI</text>
+  <text x="104" y="581" font-size="9.5" fill="#545B64" text-anchor="middle">localhost:5173</text>
+
+  <!-- User Icon -->
+  <g transform="translate(80, 606)" fill="none" stroke="#232F3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="14" r="10"/>
+    <path d="M5 46c1.8-11 9.5-17.5 19-17.5S41.2 35 43 46Z"/>
+  </g>
+  <text x="104" y="670" font-size="12" font-weight="500" fill="#16191F" text-anchor="middle">User</text>
+
+  <!-- ================================================================ -->
+  <!-- RIGHT CONTAINER CONTENT: EXTERNAL APIS & PLANNED SERVICES         -->
+  <!-- ================================================================ -->
+  <text x="958" y="156" font-size="11.5" font-weight="700" fill="#3F8624">ACTIVE PUBLIC INTEGRATIONS (NO KEY)</text>
+
+  <!-- CoinGecko API v3 (Green tile) -->
+  <rect x="962" y="182" width="60" height="60" fill="#3F8624"/>
+  <g transform="translate(973, 193)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="19" cy="19" r="14"/>
+    <path d="M12 22l4.5-6 4 4 6-8"/>
+    <circle cx="26.5" cy="12" r="1.5" fill="#FFFFFF"/>
+  </g>
+  <text x="1040" y="203" font-size="13" font-weight="700" fill="#16191F">CoinGecko API v3</text>
+  <text x="1040" y="220" font-size="10.5" fill="#545B64">Live prices (USD / INR) &amp;</text>
+  <text x="1040" y="234" font-size="10.5" fill="#545B64">coin details (with fallback)</text>
+
+  <!-- Binance Public REST API (Orange tile) -->
+  <rect x="962" y="268" width="60" height="60" fill="#ED7100"/>
+  <g transform="translate(973, 279)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="21" width="6" height="12" rx="1"/>
+    <rect x="16" y="13" width="6" height="20" rx="1"/>
+    <rect x="28" y="6" width="6" height="27" rx="1"/>
+    <polyline points="5,15 19,7 31,3"/>
+  </g>
+  <text x="1040" y="289" font-size="13" font-weight="700" fill="#16191F">Binance REST API</text>
+  <text x="1040" y="306" font-size="10.5" fill="#545B64">Active USDT trading pairs</text>
+  <text x="1040" y="320" font-size="10.5" fill="#545B64">&amp; live spot ticker prices</text>
+
+  <!-- Divider -->
+  <line x1="958" y1="364" x2="1290" y2="364" stroke="#D5DBDB" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="958" y="392" font-size="11.5" font-weight="700" fill="#D45B07">OPTIONAL / PLANNED (backend/env.example)</text>
+
+  <!-- Orange Outline Template/Document Icons (mirrors AWS replication templates) -->
+  <!-- Template 1: NewsAPI -->
+  <g transform="translate(990, 416)">
+    <rect x="0" y="0" width="38" height="48" fill="#FFFFFF" stroke="#ED7100" stroke-width="1.8"/>
+    <line x1="7" y1="11" x2="31" y2="11" stroke="#ED7100" stroke-width="2"/>
+    <rect x="7" y="19" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="22.5" x2="31" y2="22.5" stroke="#ED7100" stroke-width="1.8"/>
+    <rect x="7" y="31" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="34.5" x2="31" y2="34.5" stroke="#ED7100" stroke-width="1.8"/>
+    <text x="19" y="66" font-size="11" font-weight="600" fill="#16191F" text-anchor="middle">NewsAPI</text>
+    <text x="19" y="79" font-size="9.5" fill="#545B64" text-anchor="middle">NEWS_API_KEY</text>
+  </g>
+
+  <!-- Template 2: Alpha Vantage -->
+  <g transform="translate(1106, 416)">
+    <rect x="0" y="0" width="38" height="48" fill="#FFFFFF" stroke="#ED7100" stroke-width="1.8"/>
+    <line x1="7" y1="11" x2="31" y2="11" stroke="#ED7100" stroke-width="2"/>
+    <rect x="7" y="19" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="22.5" x2="31" y2="22.5" stroke="#ED7100" stroke-width="1.8"/>
+    <rect x="7" y="31" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="34.5" x2="31" y2="34.5" stroke="#ED7100" stroke-width="1.8"/>
+    <text x="19" y="66" font-size="11" font-weight="600" fill="#16191F" text-anchor="middle">Alpha Vantage</text>
+    <text x="19" y="79" font-size="9.5" fill="#545B64" text-anchor="middle">Stocks / Market</text>
+  </g>
+
+  <!-- Template 3: OpenAI -->
+  <g transform="translate(1222, 416)">
+    <rect x="0" y="0" width="38" height="48" fill="#FFFFFF" stroke="#ED7100" stroke-width="1.8"/>
+    <line x1="7" y1="11" x2="31" y2="11" stroke="#ED7100" stroke-width="2"/>
+    <rect x="7" y="19" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="22.5" x2="31" y2="22.5" stroke="#ED7100" stroke-width="1.8"/>
+    <rect x="7" y="31" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="34.5" x2="31" y2="34.5" stroke="#ED7100" stroke-width="1.8"/>
+    <text x="19" y="66" font-size="11" font-weight="600" fill="#16191F" text-anchor="middle">OpenAI API</text>
+    <text x="19" y="79" font-size="9.5" fill="#545B64" text-anchor="middle">AI Coach (planned)</text>
+  </g>
+
+  <!-- Template 4: Google Cloud TTS -->
+  <g transform="translate(1038, 536)">
+    <rect x="0" y="0" width="38" height="48" fill="#FFFFFF" stroke="#ED7100" stroke-width="1.8"/>
+    <line x1="7" y1="11" x2="31" y2="11" stroke="#ED7100" stroke-width="2"/>
+    <rect x="7" y="19" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="22.5" x2="31" y2="22.5" stroke="#ED7100" stroke-width="1.8"/>
+    <rect x="7" y="31" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="34.5" x2="31" y2="34.5" stroke="#ED7100" stroke-width="1.8"/>
+    <text x="19" y="66" font-size="11" font-weight="600" fill="#16191F" text-anchor="middle">Google Cloud TTS</text>
+    <text x="19" y="79" font-size="9.5" fill="#545B64" text-anchor="middle">Voice briefings</text>
+  </g>
+
+  <!-- Template 5: Redis & SMTP -->
+  <g transform="translate(1174, 536)">
+    <rect x="0" y="0" width="38" height="48" fill="#FFFFFF" stroke="#ED7100" stroke-width="1.8"/>
+    <line x1="7" y1="11" x2="31" y2="11" stroke="#ED7100" stroke-width="2"/>
+    <rect x="7" y="19" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="22.5" x2="31" y2="22.5" stroke="#ED7100" stroke-width="1.8"/>
+    <rect x="7" y="31" width="7" height="7" fill="none" stroke="#ED7100" stroke-width="1.5"/>
+    <line x1="17" y1="34.5" x2="31" y2="34.5" stroke="#ED7100" stroke-width="1.8"/>
+    <text x="19" y="66" font-size="11" font-weight="600" fill="#16191F" text-anchor="middle">Redis &amp; SMTP</text>
+    <text x="19" y="79" font-size="9.5" fill="#545B64" text-anchor="middle">Cache &amp; email</text>
+  </g>
+
+  <!-- ================================================================ -->
+  <!-- ORTHOGONAL CONNECTORS & ARROWS                                    -->
+  <!-- ================================================================ -->
+
+  <!-- 1: Monitor UI -> Vite 7 Server -> React 19 SPA -->
+  <polyline points="134,522 158,522 158,607 272,607" fill="none" stroke="#232F3E" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <line x1="340" y1="607" x2="472" y2="607" stroke="#232F3E" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- 2: Monitor UI dashed to Axios API Client (unwired, targets :8000) -->
+  <polyline points="134,502 178,502 178,377 272,377" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arrow-dashed)"/>
+
+  <!-- 3: Monitor UI -> Security & Auth Middleware (intended / direct API auth flow) -->
+  <polyline points="104,486 104,214 186,214" fill="none" stroke="#232F3E" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- 4: Axios API Client dashed to Express 4 Server (port/route mismatch) -->
+  <line x1="340" y1="377" x2="472" y2="377" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arrow-dashed)"/>
+  <text x="406" y="366" font-size="9.5" font-weight="600" fill="#C92A2A" text-anchor="middle">mismatch*</text>
+
+  <!-- 5: Security & Auth Middleware -> Express 4 Server -->
+  <polyline points="366,290 366,316 509,316 509,340" fill="none" stroke="#232F3E" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- 6: Express 4 Server -> Express API Routes workflow box -->
+  <line x1="540" y1="377" x2="610" y2="377" stroke="#232F3E" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- 7: /api/user <-> MongoDB (bidirectional) -->
+  <line x1="546" y1="222" x2="610" y2="222" stroke="#232F3E" stroke-width="1.7" marker-start="url(#arrow-start)" marker-end="url(#arrow)"/>
+
+  <!-- 8: /api/crypto -> CoinGecko API v3 (across gap) -->
+  <polyline points="864,282 914,282 914,212 956,212" fill="none" stroke="#232F3E" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- 9: /api/crypto -> Binance REST API (across gap) -->
+  <polyline points="864,298 956,298" fill="none" stroke="#232F3E" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- Dashed: Express API Routes -> Optional/Planned Integrations -->
+  <polyline points="864,454 914,454 914,442 978,442" fill="none" stroke="#545B64" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrow-dashed)"/>
+
+  <!-- Dashed: Production Deployment relation (SPA -> Production Host) -->
+  <line x1="540" y1="607" x2="646" y2="607" stroke="#545B64" stroke-width="1.4" stroke-dasharray="4,4" marker-end="url(#arrow-dashed)"/>
+
+  <!-- ================================================================ -->
+  <!-- NUMBERED DARK CIRCLE BADGES (exact AWS diagram style)             -->
+  <!-- ================================================================ -->
+  <!-- Badge 1 -->
+  <circle cx="215" cy="586" r="13" fill="#16191F"/>
+  <text x="215" y="590.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+  <!-- Badge 2 -->
+  <circle cx="222" cy="356" r="13" fill="#16191F"/>
+  <text x="222" y="360.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+  <!-- Badge 3 -->
+  <circle cx="104" cy="442" r="13" fill="#16191F"/>
+  <text x="104" y="446.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+
+  <!-- Badge 4 -->
+  <circle cx="445" cy="316" r="13" fill="#16191F"/>
+  <text x="445" y="320.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+
+  <!-- Badge 5 -->
+  <circle cx="576" cy="356" r="13" fill="#16191F"/>
+  <text x="576" y="360.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+
+  <!-- Badge 6 -->
+  <circle cx="578" cy="200" r="13" fill="#16191F"/>
+  <text x="578" y="204.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+
+  <!-- Badge 7 -->
+  <circle cx="914" cy="244" r="13" fill="#16191F"/>
+  <text x="914" y="248.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+
+  <!-- Badge 8 -->
+  <circle cx="914" cy="322" r="13" fill="#16191F"/>
+  <text x="914" y="326.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+
+  <!-- Badge 9 -->
+  <circle cx="914" cy="476" r="13" fill="#16191F"/>
+  <text x="914" y="480.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+
+  <!-- ================================================================ -->
+  <!-- LEGEND BAR (below outer frame, clean & compact)                   -->
+  <!-- ================================================================ -->
+  <g transform="translate(24, 738)">
+    <rect x="0" y="0" width="1312" height="38" fill="#F8F9FA" stroke="#D5DBDB" stroke-width="1"/>
+
+    <line x1="18" y1="19" x2="48" y2="19" stroke="#232F3E" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="56" y="23" font-size="11" fill="#16191F">Implemented flow</text>
+
+    <line x1="176" y1="19" x2="206" y2="19" stroke="#545B64" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow-dashed)"/>
+    <text x="214" y="23" font-size="11" fill="#16191F">Unwired / planned</text>
+
+    <rect x="342" y="10" width="18" height="18" fill="#3F8624"/>
+    <text x="368" y="23" font-size="11" fill="#16191F">Live API / SPA</text>
+
+    <rect x="472" y="10" width="18" height="18" fill="#ED7100"/>
+    <text x="498" y="23" font-size="11" fill="#16191F">Server / Mock routes</text>
+
+    <rect x="636" y="10" width="18" height="18" fill="#FFFFFF" stroke="#ED7100" stroke-width="1.6"/>
+    <text x="662" y="23" font-size="11" fill="#16191F">Optional (env.example)</text>
+
+    <rect x="810" y="10" width="18" height="18" fill="#FFF5F5" stroke="#DD344C" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <text x="836" y="23" font-size="11" fill="#C92A2A">Missing route blocker</text>
+
+    <text x="1294" y="23" font-size="10.5" fill="#545B64" text-anchor="end">*api.js targets :8000/api/portfolio-recommendations</text>
+  </g>
+</svg>
